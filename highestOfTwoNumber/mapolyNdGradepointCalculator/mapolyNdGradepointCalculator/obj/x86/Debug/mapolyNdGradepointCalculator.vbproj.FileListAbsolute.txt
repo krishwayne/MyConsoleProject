@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\bin\Debug\mapolyNdGradepointCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\bin\Debug\mapolyNdGradepointCalculator.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\bin\Debug\mapolyNdGradepointCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\obj\x86\Debug\mapolyNdGradepointCalculator.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\obj\x86\Debug\mapolyNdGradepointCalculator.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\obj\x86\Debug\mapolyNdGradepointCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\obj\x86\Debug\mapolyNdGradepointCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNdGradepointCalculator\mapolyNdGradepointCalculator\obj\x86\Debug\mapolyNdGradepointCalculator.pdb

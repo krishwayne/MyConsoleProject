@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\obj\x86\Debug\simpleAgeCalculator.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\obj\x86\Debug\simpleAgeCalculator.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\bin\Debug\simpleAgeCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\bin\Debug\simpleAgeCalculator.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\bin\Debug\simpleAgeCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\obj\x86\Debug\simpleAgeCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\obj\x86\Debug\simpleAgeCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleAgeCalculator\simpleAgeCalculator\obj\x86\Debug\simpleAgeCalculator.pdb

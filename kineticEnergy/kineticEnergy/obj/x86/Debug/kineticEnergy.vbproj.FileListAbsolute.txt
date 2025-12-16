@@ -1,0 +1,8 @@
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\bin\Debug\kineticEnergy.exe
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\bin\Debug\kineticEnergy.pdb
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\bin\Debug\kineticEnergy.xml
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\obj\x86\Debug\kineticEnergy.Resources.resources
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\obj\x86\Debug\kineticEnergy.vbproj.GenerateResource.Cache
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\obj\x86\Debug\kineticEnergy.exe
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\obj\x86\Debug\kineticEnergy.xml
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\kineticEnergy\kineticEnergy\obj\x86\Debug\kineticEnergy.pdb

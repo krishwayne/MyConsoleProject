@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\bin\Debug\SlopeOfNumber.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\bin\Debug\SlopeOfNumber.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\bin\Debug\SlopeOfNumber.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\obj\x86\Debug\SlopeOfNumber.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\obj\x86\Debug\SlopeOfNumber.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\obj\x86\Debug\SlopeOfNumber.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\obj\x86\Debug\SlopeOfNumber.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SlopeOfNumber\SlopeOfNumber\obj\x86\Debug\SlopeOfNumber.pdb

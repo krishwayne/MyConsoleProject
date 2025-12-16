@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\bin\Debug\ndGpFunction.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\bin\Debug\ndGpFunction.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\bin\Debug\ndGpFunction.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\obj\x86\Debug\ndGpFunction.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\obj\x86\Debug\ndGpFunction.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\obj\x86\Debug\ndGpFunction.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\obj\x86\Debug\ndGpFunction.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\ndGpFunction\ndGpFunction\obj\x86\Debug\ndGpFunction.pdb

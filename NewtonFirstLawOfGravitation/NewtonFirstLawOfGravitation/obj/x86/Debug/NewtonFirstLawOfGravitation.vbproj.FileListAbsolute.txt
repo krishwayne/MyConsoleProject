@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\obj\x86\Debug\NewtonFirstLawOfGravitation.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\obj\x86\Debug\NewtonFirstLawOfGravitation.vbproj.GenerateResource.Cache
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\bin\Debug\NewtonFirstLawOfGravitation.exe
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\bin\Debug\NewtonFirstLawOfGravitation.pdb
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\bin\Debug\NewtonFirstLawOfGravitation.xml
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\obj\x86\Debug\NewtonFirstLawOfGravitation.exe
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\obj\x86\Debug\NewtonFirstLawOfGravitation.xml
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\NewtonFirstLawOfGravitation\NewtonFirstLawOfGravitation\obj\x86\Debug\NewtonFirstLawOfGravitation.pdb

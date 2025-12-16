@@ -1,0 +1,8 @@
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\bin\Debug\Matrix.exe
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\bin\Debug\Matrix.pdb
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\bin\Debug\Matrix.xml
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\obj\x86\Debug\Matrix.Resources.resources
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\obj\x86\Debug\MatrixOfDetermination.vbproj.GenerateResource.Cache
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\obj\x86\Debug\Matrix.exe
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\obj\x86\Debug\Matrix.xml
+C:\Users\CGW\onedrive\documents\visual studio 2010\Projects\Matrix\Matrix\obj\x86\Debug\Matrix.pdb

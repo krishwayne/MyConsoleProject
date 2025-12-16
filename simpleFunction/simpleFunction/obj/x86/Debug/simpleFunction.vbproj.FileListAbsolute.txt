@@ -1,0 +1,8 @@
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\bin\Debug\simpleFunction.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\bin\Debug\simpleFunction.pdb
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\bin\Debug\simpleFunction.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\obj\x86\Debug\simpleFunction.Resources.resources
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\obj\x86\Debug\simpleFunction.vbproj.GenerateResource.Cache
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\obj\x86\Debug\simpleFunction.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\obj\x86\Debug\simpleFunction.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simpleFunction\simpleFunction\obj\x86\Debug\simpleFunction.pdb

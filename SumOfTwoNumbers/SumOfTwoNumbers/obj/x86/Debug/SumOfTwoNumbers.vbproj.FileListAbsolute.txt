@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\bin\Debug\SumOfTwoNumbers.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\bin\Debug\SumOfTwoNumbers.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\bin\Debug\SumOfTwoNumbers.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\obj\x86\Debug\SumOfTwoNumbers.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\obj\x86\Debug\SumOfTwoNumbers.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\obj\x86\Debug\SumOfTwoNumbers.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\obj\x86\Debug\SumOfTwoNumbers.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\SumOfTwoNumbers\SumOfTwoNumbers\obj\x86\Debug\SumOfTwoNumbers.pdb

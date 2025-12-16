@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\obj\x86\Debug\QuadraticEquation.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\obj\x86\Debug\QuadraticEquation.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\bin\Debug\QuadraticEquation.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\bin\Debug\QuadraticEquation.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\bin\Debug\QuadraticEquation.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\obj\x86\Debug\QuadraticEquation.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\obj\x86\Debug\QuadraticEquation.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\QuadraticEquation\QuadraticEquation\obj\x86\Debug\QuadraticEquation.pdb

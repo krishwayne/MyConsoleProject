@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\bin\Debug\boylesLaw.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\bin\Debug\boylesLaw.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\bin\Debug\boylesLaw.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\obj\x86\Debug\boylesLaw.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\obj\x86\Debug\boylesLaw.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\obj\x86\Debug\boylesLaw.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\obj\x86\Debug\boylesLaw.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\boylesLaw\boylesLaw\obj\x86\Debug\boylesLaw.pdb

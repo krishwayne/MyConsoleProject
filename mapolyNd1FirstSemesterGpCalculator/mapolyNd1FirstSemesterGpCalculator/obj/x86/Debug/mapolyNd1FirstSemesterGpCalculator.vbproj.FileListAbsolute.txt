@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\bin\Debug\mapolyNd1FirstSemesterGpCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\bin\Debug\mapolyNd1FirstSemesterGpCalculator.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\bin\Debug\mapolyNd1FirstSemesterGpCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\obj\x86\Debug\mapolyNd1FirstSemesterGpCalculator.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\obj\x86\Debug\mapolyNd1FirstSemesterGpCalculator.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\obj\x86\Debug\mapolyNd1FirstSemesterGpCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\obj\x86\Debug\mapolyNd1FirstSemesterGpCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\mapolyNd1FirstSemesterGpCalculator\mapolyNd1FirstSemesterGpCalculator\obj\x86\Debug\mapolyNd1FirstSemesterGpCalculator.pdb

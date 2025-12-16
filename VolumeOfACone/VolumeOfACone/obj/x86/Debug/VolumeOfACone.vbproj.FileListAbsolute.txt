@@ -1,0 +1,8 @@
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\bin\Debug\VolumeOfACone.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\bin\Debug\VolumeOfACone.pdb
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\bin\Debug\VolumeOfACone.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\obj\x86\Debug\VolumeOfACone.Resources.resources
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\obj\x86\Debug\VolumeOfACone.vbproj.GenerateResource.Cache
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\obj\x86\Debug\VolumeOfACone.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\obj\x86\Debug\VolumeOfACone.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\VolumeOfACone\VolumeOfACone\obj\x86\Debug\VolumeOfACone.pdb

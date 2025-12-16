@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\bin\Debug\simpleCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\bin\Debug\simpleCalculator.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\bin\Debug\simpleCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\obj\x86\Debug\simpleCalculator.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\obj\x86\Debug\simpleCalculator.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\obj\x86\Debug\simpleCalculator.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\obj\x86\Debug\simpleCalculator.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCalculator\simpleCalculator\obj\x86\Debug\simpleCalculator.pdb

@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\bin\Debug\loanApplicationV2.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\bin\Debug\loanApplicationV2.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\bin\Debug\loanApplicationV2.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\obj\x86\Debug\loanApplicationV2.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\obj\x86\Debug\loanApplicationV2.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\obj\x86\Debug\loanApplicationV2.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\obj\x86\Debug\loanApplicationV2.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\loanApplicationV2\loanApplicationV2\obj\x86\Debug\loanApplicationV2.pdb

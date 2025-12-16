@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\obj\x86\Debug\highestOfTwoNumber.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\obj\x86\Debug\highestOfTwoNumber.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\bin\Debug\highestOfTwoNumber.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\bin\Debug\highestOfTwoNumber.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\bin\Debug\highestOfTwoNumber.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\obj\x86\Debug\highestOfTwoNumber.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\obj\x86\Debug\highestOfTwoNumber.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\highestOfTwoNumber\highestOfTwoNumber\obj\x86\Debug\highestOfTwoNumber.pdb

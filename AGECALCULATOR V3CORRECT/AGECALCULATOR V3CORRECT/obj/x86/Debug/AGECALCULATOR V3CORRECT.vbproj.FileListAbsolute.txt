@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\bin\Debug\AGECALCULATOR V3CORRECT.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\bin\Debug\AGECALCULATOR V3CORRECT.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\bin\Debug\AGECALCULATOR V3CORRECT.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\obj\x86\Debug\AGECALCULATOR_V3CORRECT.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\obj\x86\Debug\AGECALCULATOR V3CORRECT.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\obj\x86\Debug\AGECALCULATOR V3CORRECT.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\obj\x86\Debug\AGECALCULATOR V3CORRECT.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\AGECALCULATOR V3CORRECT\AGECALCULATOR V3CORRECT\obj\x86\Debug\AGECALCULATOR V3CORRECT.pdb

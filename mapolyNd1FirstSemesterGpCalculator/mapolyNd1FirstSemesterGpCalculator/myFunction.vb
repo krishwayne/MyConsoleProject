@@ -1,0 +1,3 @@
+﻿Module myFunction
+
+End Module

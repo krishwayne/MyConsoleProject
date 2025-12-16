@@ -1,0 +1,9 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\bin\Debug\simpleCal_W.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\bin\Debug\simpleCal_W.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\bin\Debug\simpleCal_W.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\obj\x86\Debug\simpleCal_W.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\obj\x86\Debug\simpleCal_W.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\obj\x86\Debug\simpleCal_W.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\obj\x86\Debug\simpleCal_W.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\obj\x86\Debug\simpleCal_W.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\simpleCal_W\simpleCal_W\obj\x86\Debug\simpleCal_W.Form1.resources

@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\obj\x86\Debug\nationalDiplomaGpCalculatorv2.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\obj\x86\Debug\nationalDiplomaGpCalculatorv2.vbproj.GenerateResource.Cache
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\bin\Debug\nationalDiplomaGpCalculatorv2.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\bin\Debug\nationalDiplomaGpCalculatorv2.pdb
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\bin\Debug\nationalDiplomaGpCalculatorv2.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\obj\x86\Debug\nationalDiplomaGpCalculatorv2.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\obj\x86\Debug\nationalDiplomaGpCalculatorv2.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\nationalDiplomaGpCalculatorv2\nationalDiplomaGpCalculatorv2\obj\x86\Debug\nationalDiplomaGpCalculatorv2.pdb

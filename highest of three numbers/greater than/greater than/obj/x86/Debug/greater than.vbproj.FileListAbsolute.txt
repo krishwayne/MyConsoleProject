@@ -1,0 +1,8 @@
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\bin\Debug\greater than.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\bin\Debug\greater than.pdb
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\bin\Debug\greater than.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\obj\x86\Debug\greater_than.Resources.resources
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\obj\x86\Debug\greater than.vbproj.GenerateResource.Cache
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\obj\x86\Debug\greater than.exe
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\obj\x86\Debug\greater than.xml
+c:\users\cgw\onedrive\documents\visual studio 2010\Projects\greater than\greater than\obj\x86\Debug\greater than.pdb

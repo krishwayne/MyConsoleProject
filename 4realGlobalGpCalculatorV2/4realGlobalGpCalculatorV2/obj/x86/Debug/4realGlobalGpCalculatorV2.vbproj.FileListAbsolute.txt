@@ -1,0 +1,8 @@
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\bin\Debug\4realGlobalGpCalculatorV2.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\bin\Debug\4realGlobalGpCalculatorV2.pdb
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\bin\Debug\4realGlobalGpCalculatorV2.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\obj\x86\Debug\_4realGlobalGpCalculatorV2.Resources.resources
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\obj\x86\Debug\4realGlobalGpCalculatorV2.vbproj.GenerateResource.Cache
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\obj\x86\Debug\4realGlobalGpCalculatorV2.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\obj\x86\Debug\4realGlobalGpCalculatorV2.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\4realGlobalGpCalculatorV2\4realGlobalGpCalculatorV2\obj\x86\Debug\4realGlobalGpCalculatorV2.pdb

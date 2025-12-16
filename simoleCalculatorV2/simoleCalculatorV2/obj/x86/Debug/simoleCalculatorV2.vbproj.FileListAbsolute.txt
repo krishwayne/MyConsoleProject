@@ -1,0 +1,8 @@
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\bin\Debug\simoleCalculatorV2.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\bin\Debug\simoleCalculatorV2.pdb
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\bin\Debug\simoleCalculatorV2.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\obj\x86\Debug\simoleCalculatorV2.Resources.resources
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\obj\x86\Debug\simoleCalculatorV2.vbproj.GenerateResource.Cache
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\obj\x86\Debug\simoleCalculatorV2.exe
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\obj\x86\Debug\simoleCalculatorV2.xml
+C:\Users\CGW\OneDrive\Documents\Visual Studio 2010\Projects\simoleCalculatorV2\simoleCalculatorV2\obj\x86\Debug\simoleCalculatorV2.pdb
